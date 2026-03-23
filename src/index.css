@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+  
+  --color-brutal-yellow: #ffff00;
+  --color-brutal-pink: #ff00ff;
+  --color-brutal-cyan: #00ffff;
+  --color-brutal-green: #00ff00;
+  --color-brutal-black: #000000;
+  
+  --shadow-brutal: 8px 8px 0px 0px rgba(0,0,0,1);
+  --shadow-brutal-sm: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700;900&display=swap');
+}
